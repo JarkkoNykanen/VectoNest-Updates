@@ -2,10 +2,10 @@
   "update": {
     "schemaVersion": 1,
     "product": "VectoNest",
-    "version": "1.2.26",
-    "packageUrl": "https://github.com/JarkkoNykanen/VectoNest-Updates/releases/download/v1.2.26/VectoNest-1.2.26.zip",
-    "sha256": "399FCA6177DCF403532D0444BD3D469A4AFE351480BCD242E40514C4A511AD34",
-    "publishedUtc": "2026-12-04T00:44:04.6241084+00:00"
+    "version": "1.2.27",
+    "packageUrl": "https://github.com/JarkkoNykanen/VectoNest-Updates/releases/download/v1.2.27/VectoNest-1.2.27.zip",
+    "sha256": "1AEA092927283412FCF21AE9E9506EDCC45B3CF90F019286CD21F6E4FACD4446",
+    "publishedUtc": "2026-12-06T16:39:36.3634447+00:00"
   },
-  "signature": "PO2F66g\u002B8ooQ\u002B\u002BC9WngYm9fcQS7J2ehgm1P9DtTNrzu8CVOgMPbzu67Ivo\u002BeVE8pGjtK5djFVssDbDfSmOnlsg=="
+  "signature": "lGzEjMzsAGwd6yFu\u002BSaK45\u002BOVorv\u002BgHdNLwgHUJIzcSJ96OFAeSol9LhfLdoE8gg/iCjpTy\u002Bgq7pXQNrCMrJfA=="
 }
